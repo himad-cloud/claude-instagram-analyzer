@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-instagram-analyzer",
+  "description": "Instagram account analyzer skill for Claude",
+  "owner": {
+    "name": "Hassan (@hassanshammala.ai)",
+    "url": "https://www.instagram.com/hassanshammala.ai/"
+  },
+  "plugins": [
+    {
+      "name": "ig-analyzer",
+      "description": "Analyze an Instagram account and its competitors from your browser, and get a report with profile rewrites and 10 content ideas.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/himad-cloud/claude-instagram-analyzer"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-28",
+  "goal": "grow followers",
+  "account": {
+    "handle": "username",
+    "name_field": "name field as shown",
+    "followers": "2,450",
+    "following": "120",
+    "posts_count": "38",
+    "category": "Digital creator",
+    "bio": "bio as shown",
+    "link": "example.com",
+    "highlights": ["About", "Pricing"],
+    "has_story": false,
+    "is_owner": true,
+    "pinned": ["/p/XXXX/"],
+    "posts": [
+      {
+        "url": "/reel/XXXX/",
+        "type": "reel",
+        "views": "12.3K",
+        "og": "250 likes, 84 comments - username on November 20, 2026: \"caption\"",
+        "likes": null,
+        "comments": null,
+        "caption": null,
+        "hook": "first line of the video or caption",
+        "cta": "comment keyword",
+        "insights": {
+          "views": "12,345",
+          "reach": "10,210",
+          "non_follower_pct": "88.5",
+          "likes": "248",
+          "comments": "84",
+          "saves": "310",
+          "shares": "95",
+          "follows": "41"
+        }
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "handle": "competitor",
+      "followers": "18.6K",
+      "posts": [
+        {
+          "url": "/reel/YYYY/",
+          "type": "reel",
+          "views": "64K",
+          "og": "1,120 likes, 390 comments - competitor on November 19, 2026: \"…\"",
+          "hook": "",
+          "cta": ""
+        }
+      ]
+    }
+  ]
+}

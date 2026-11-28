@@ -1,0 +1,22 @@
+{
+  "name": "ig-analyzer",
+  "description": "Instagram account analyzer: audits your profile, finds and studies your competitors' top posts and comments from your own browser, and writes a report with a 100-point profile score, copy-ready rewrites and 10 content ideas.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hassan (@hassanshammala.ai)",
+    "url": "https://www.instagram.com/hassanshammala.ai/"
+  },
+  "homepage": "https://github.com/himad-cloud/claude-instagram-analyzer",
+  "repository": "https://github.com/himad-cloud/claude-instagram-analyzer",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "instagram-analyzer",
+    "instagram-audit",
+    "competitor-analysis",
+    "content-ideas",
+    "reels",
+    "claude-skill",
+    "arabic"
+  ]
+}
